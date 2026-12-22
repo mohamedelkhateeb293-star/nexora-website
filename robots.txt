@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedelkhateeb293-star.github.io/nexora-website/sitemap.xml
