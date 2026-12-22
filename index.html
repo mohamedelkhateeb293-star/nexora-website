@@ -1,16 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="google-site-verification" content="XFpyOOJB4AqmfXTv0NpL9JgtANGUhXO2VQnbfGU2OUU">
 
 <meta name="description" content="Nexora Digital provides professional website development, e-commerce solutions and custom web systems in Egypt.">
 <meta name="keywords" content="Nexora Digital, Web Development, Website Design, E-commerce, Web Systems, Egypt">
 <meta name="author" content="Nexora Digital">
 <meta name="robots" content="index, follow">
-<meta name="language" content="English">
 
 <link rel="icon" type="image/png" href="nexora-logo.png">
 <meta name="theme-color" content="#071326">
@@ -27,6 +26,10 @@
 box-sizing:border-box;
 margin:0;
 padding:0;
+}
+
+html{
+scroll-behavior:smooth;
 }
 
 body{
@@ -89,6 +92,11 @@ gap:20px;
 .nav-links a{
 color:#c5d5e8;
 font-size:14px;
+transition:color .3s;
+}
+
+.nav-links a:hover{
+color:#50b4ff;
 }
 
 .lang-btn{
@@ -136,6 +144,12 @@ background:#1689ee;
 padding:13px 27px;
 border-radius:7px;
 font-weight:bold;
+transition:background .3s,transform .3s;
+}
+
+.btn:hover{
+background:#0874d0;
+transform:translateY(-2px);
 }
 
 .section{
@@ -165,6 +179,12 @@ background:#10223b;
 border:1px solid #203b5b;
 padding:25px;
 border-radius:12px;
+transition:transform .3s,border-color .3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#269cff;
 }
 
 .card h3{
@@ -188,8 +208,63 @@ margin:15px auto;
 color:#b8c9dc;
 }
 
+/* CONTACT SECTION */
+
 .contact{
 text-align:center;
+background:linear-gradient(180deg,#071326,#0c1b30);
+}
+
+.contact-box{
+max-width:750px;
+margin:auto;
+padding:35px 25px;
+background:#10223b;
+border:1px solid #203b5b;
+border-radius:15px;
+}
+
+.contact-box p{
+color:#b8c9dc;
+margin-bottom:20px;
+}
+
+.contact-email{
+display:block;
+width:fit-content;
+max-width:100%;
+margin:0 auto 25px;
+color:#55b5ff;
+font-size:18px;
+font-weight:bold;
+overflow-wrap:anywhere;
+}
+
+.contact-email:hover{
+text-decoration:underline;
+}
+
+.contact-actions{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.quote-btn{
+display:inline-block;
+padding:12px 24px;
+border:1px solid #269cff;
+border-radius:7px;
+color:#55b5ff;
+font-weight:bold;
+transition:background .3s,color .3s;
+}
+
+.quote-btn:hover{
+background:#1689ee;
+color:white;
 }
 
 footer{
@@ -206,6 +281,10 @@ text-align:right;
 
 [dir="rtl"] .tag{
 letter-spacing:0;
+}
+
+[dir="rtl"] .contact{
+text-align:center;
 }
 
 @media(max-width:600px){
@@ -228,6 +307,23 @@ padding:75px 0;
 .logo img{
 width:48px;
 height:48px;
+}
+
+.contact-box{
+padding:28px 18px;
+}
+
+.contact-email{
+font-size:16px;
+}
+
+.contact-actions{
+flex-direction:column;
+}
+
+.contact-actions .btn,
+.contact-actions .quote-btn{
+width:100%;
 }
 
 }
@@ -258,14 +354,12 @@ height:48px;
 <button class="lang-btn" onclick="toggleLanguage()">العربية</button>
 
 </div>
-
 </nav>
 </div>
 </header>
 
 <main>
 
-<!-- HERO SECTION -->
 <section class="hero">
 <div class="container">
 
@@ -295,7 +389,6 @@ Explore Our Services
 </div>
 </section>
 
-<!-- SERVICES SECTION -->
 <section class="section" id="services">
 <div class="container">
 
@@ -340,7 +433,6 @@ Practical web systems and dashboards built around your business needs.
 </div>
 </section>
 
-<!-- WHY CHOOSE NEXORA SECTION -->
 <section class="section" id="why-us">
 <div class="container">
 
@@ -398,7 +490,6 @@ Useful digital tools that help organize and improve everyday business operations
 </div>
 </section>
 
-<!-- ABOUT SECTION -->
 <section class="section about" id="about">
 <div class="container">
 
@@ -419,7 +510,6 @@ Our goal is to turn ideas into digital solutions that make a difference.
 </div>
 </section>
 
-<!-- CONTACT SECTION -->
 <section class="section contact" id="contact">
 <div class="container">
 
@@ -430,17 +520,41 @@ Let's Build Something Great
 </h2>
 
 <p class="subtitle"
-data-en="Have a project in mind? Contact our team."
-data-ar="هل لديك فكرة أو مشروع؟ تواصل مع فريقنا.">
-Have a project in mind? Contact our team.
+data-en="Have a project in mind? Contact our team and request your free quote."
+data-ar="هل لديك فكرة أو مشروع؟ تواصل مع فريقنا واطلب عرض سعر مجاني.">
+Have a project in mind? Contact our team and request your free quote.
 </p>
 
+<div class="contact-box">
+
+<p
+data-en="Get in touch with Nexora Digital for your next project."
+data-ar="تواصل مع Nexora Digital لمناقشة مشروعك القادم.">
+Get in touch with Nexora Digital for your next project.
+</p>
+
+<a class="contact-email" href="mailto:nexora.eg.digital@gmail.com">
+nexora.eg.digital@gmail.com
+</a>
+
+<div class="contact-actions">
+
 <a class="btn"
-href="mailto:nexora.eg.digital@gmail.com"
+href="mailto:nexora.eg.digital@gmail.com?subject=Nexora%20Digital%20-%20Project%20Inquiry"
 data-en="Contact Us"
 data-ar="تواصل معنا">
 Contact Us
 </a>
+
+<a class="quote-btn"
+href="mailto:nexora.eg.digital@gmail.com?subject=Nexora%20Digital%20-%20Free%20Quote%20Request&body=Hello%20Nexora%20Digital%2C%0A%0AI%20would%20like%20to%20request%20a%20free%20quote%20for%20my%20project.%0A%0AProject%20Details%3A%0A"
+data-en="Request a Free Quote"
+data-ar="اطلب عرض سعر مجاني">
+Request a Free Quote
+</a>
+
+</div>
+</div>
 
 </div>
 </section>
